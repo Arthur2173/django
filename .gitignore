@@ -1,8 +1,28 @@
-*.pyc
+# --- Python ---
 __pycache__/
-db.sqlite3
-.env
-venv/
+*.py[cod]
+*$py.class
+*.so
+.Python
 env/
-media/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
 
+# --- Django ---
+db.sqlite3
+db.sqlite3-journal
+/static/
+/media/
+/staticfiles/
+.env
+
+# --- IDEs/Editores ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Logs/Outros ---
+*.log
+.DS_Store
